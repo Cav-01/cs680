@@ -15,7 +15,7 @@ public class SingletonPrimeGeneratorTest {
         assertSame(instance1, instance2);
     }
     @Test
-    public void generatePrimesTwice() {
+    public void generatePrimesTwiceDoesNotCreateDuplicates() {
         SingletonPrimeGenerator instance = SingletonPrimeGenerator.getInstance(1, 10);
         instance.generatePrimes();
         instance.generatePrimes();
