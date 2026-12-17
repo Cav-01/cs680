@@ -57,6 +57,6 @@ public class LinkTest {
         Link to_rm = new Link(null, "to_rm", 0, TestFixtureInitializer.TIME, rm);
         assertSame(rm, to_rm.getTarget());
     }
-    
+
 
 }
