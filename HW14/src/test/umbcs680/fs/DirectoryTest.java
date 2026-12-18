@@ -70,7 +70,7 @@ public class DirectoryTest {
     // comparator tests
 
     @Test
-    public void getChildrenDefaultaToAlphabeticalComparator() {
+    public void getChildrenDefaultsToAlphabeticalComparator() {
         assertEquals(List.of("A", "B", "C", "D", "E", "F"),
                 names(createSortingDirectory().getChildren()));
     }
